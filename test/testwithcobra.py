@@ -82,7 +82,7 @@ if __name__ == "__main__":
     
     # ========== 1. Load test dataset ==========
     print("Loading test dataset...")
-    test_dataset = RNAGraphDatasetNew(root='data/processed/CORBRA/TL12')
+    test_dataset = RNAGraphDatasetNew(root='data/processed/HARI_JL10_TL12/TL12')
 
     num_rna = len(test_dataset)
     num_nucleotides = 0
